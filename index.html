@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinimo: Taş Eşleştirme</title>
+<meta name="description" content="Dönen çini tabaklardan taşları al, rafta üçle. Çevrimdışı, enerjisiz, sakin bir bulmaca.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cinimo: Taş Eşleştirme">
+<meta property="og:description" content="Dönen çini tabaklardan taşları al, rafta üçle.">
+<meta property="og:image" content="https://mustafaemirkocyigitt.github.io/cinimo/assets/share_tr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mustafaemirkocyigitt.github.io/cinimo/">
+<meta name="theme-color" content="#123469">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">İçeriğe geç</a>
+
+<nav class="top" id="top">
+  <a class="brand" href="#"><img src="assets/icon.png" alt="" width="40" height="40"><span>Cinimo</span></a>
+  <div class="links">
+    <a href="#oyun" data-t="navHow">Nasıl oynanır</a>
+    <a href="#tabaklar" data-t="navPlates">Tabaklar</a>
+    <a href="#sorular" data-t="navFaq">Sorular</a>
+    <button class="lang" type="button" id="lang" lang="en">English</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="pitch">
+      <h1 data-t="h1">Dönen tabaktan taşı al, rafta üçle.</h1>
+      <p class="lead" data-t="lead">El boyaması çini tabaklarda oynanan sakin bir taş eşleştirme bulmacası.</p>
+      <p class="cta"><span class="badge" data-t="soon">Yakında Google Play’de</span><span class="later" data-t="ios">iPhone sürümü ardından gelecek.</span></p>
+      <ul class="facts">
+        <li data-t="f1">İnternetsiz oynanır</li>
+        <li data-t="f2">Can ve enerji yok</li>
+        <li data-t="f3">Türkçe ve İngilizce</li>
+      </ul>
+    </div>
+
+    <div class="demo">
+      <div class="demo-bar">
+        <p data-t="try">Şimdi dene: bir taşa dokun, üç aynısını topla.</p>
+        <span class="moves" id="moves">Hamle 0</span>
+      </div>
+      <div class="plate" id="plate">
+        <img class="rim" src="assets/hero_plate.webp" alt="" width="900" height="900">
+        <div class="well" aria-hidden="true"></div>
+        <div class="brushline" aria-hidden="true"></div>
+        <img class="rosette" src="assets/m_rozet.webp" alt="" width="192" height="192">
+        <div id="ring"></div>
+        <svg class="brush" viewBox="0 0 40 120" aria-hidden="true">
+          <path d="M20 0C27 14 31 24 28 34H12C9 24 13 14 20 0Z" fill="#1F4E9C"/>
+          <rect x="11" y="33" width="18" height="17" rx="3" fill="#E6A935"/>
+          <path d="M13 50h14l-3 66a4 4 0 0 1-8 0Z" fill="#7A5A2E"/>
+        </svg>
+        <div class="done" id="done" hidden>
+          <strong id="doneText"></strong>
+          <button type="button" id="again" data-t="again">Yeni tabak</button>
+        </div>
+      </div>
+      <div class="shelf" id="shelf" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<div class="frieze" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="how" id="oyun">
+    <h2 data-t="howTitle">Üç hamlede öğrenilir</h2>
+    <ol>
+      <li>
+        <figure class="phone"><img data-screen="play_board" src="assets/screen_tr_play_board.webp" alt="" loading="lazy" width="540" height="1125"></figure>
+        <h3 data-t="s1t">Tabağı izle</h3>
+        <p data-t="s1">Halkalar döner. İstediğin taşın fırça hattına geldiği anı kolla.</p>
+      </li>
+      <li>
+        <figure class="phone"><img data-screen="play_shelf" src="assets/screen_tr_play_shelf.webp" alt="" loading="lazy" width="540" height="1125"></figure>
+        <h3 data-t="s2t">Rafa al, üçle</h3>
+        <p data-t="s2">Aynı motiften üç taş rafta buluşunca temizlenir. Raf dolmadan tabağı bitir.</p>
+      </li>
+      <li>
+        <figure class="phone night"><img data-screen="chest" src="assets/screen_tr_chest.webp" alt="" loading="lazy" width="540" height="1125"></figure>
+        <h3 data-t="s3t">Sandığını aç</h3>
+        <p data-t="s3">Her bölümün sonunda sandık, coin ve güçlendirici. En az hamleyle üç yıldız.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wall" id="tabaklar">
+    <div class="wall-head">
+      <h2 data-t="wallTitle">24 bölüm, 24 tabak</h2>
+      <p data-t="wall">Bitirdiğin her bölümün tabağı Çini duvarına asılır. Yakından bakmak için bir tabağa dokun.</p>
+    </div>
+    <div class="plates" id="plates"></div>
+  </section>
+
+  <section class="more">
+    <div class="shots">
+      <figure class="phone"><img data-screen="home" src="assets/screen_tr_home.webp" alt="" loading="lazy" width="540" height="1125"></figure>
+      <figure class="phone"><img data-screen="daily" src="assets/screen_tr_daily.webp" alt="" loading="lazy" width="540" height="1125"></figure>
+      <figure class="phone dark"><img data-screen="dark" src="assets/screen_tr_dark.webp" alt="" loading="lazy" width="540" height="1125"></figure>
+    </div>
+    <div class="more-text">
+      <h2 data-t="moreTitle">Her güne bir tabak</h2>
+      <dl>
+        <div><dt data-t="d1t">Günlük tabak</dt><dd data-t="d1">Her gün yeni bir bulmaca. Seri yap, ödülünü al.</dd></div>
+        <div><dt data-t="d2t">Takıldığında yardım</dt><dd data-t="d2">Geri al, İpucu ve Karıştır. Coin ile ya da ödüllü reklamla.</dd></div>
+        <div><dt data-t="d3t">Görevler ve giriş ödülü</dt><dd data-t="d3">Her gün küçük hedefler, geri döndüğünde seni bekleyen ödül.</dd></div>
+        <div><dt data-t="d4t">Gözüne göre</dt><dd data-t="d4">Koyu tema, renk körlüğüne uygun görünüm, tek elle dikey oyun.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="faq" id="sorular">
+    <h2 data-t="faqTitle">Merak edilenler</h2>
+    <details><summary data-t="q1">Ne zaman çıkıyor?</summary><p data-t="a1">Yakında. Önce Android için Google Play’de, ardından iPhone’da.</p></details>
+    <details><summary data-t="q2">İnternet gerekir mi?</summary><p data-t="a2">Hayır. Bütün seviyeler çevrimdışı açıktır.</p></details>
+    <details><summary data-t="q3">Can ya da enerji sistemi var mı?</summary><p data-t="a3">Yok. Seviyeyi kaybedersen “Tekrar dene” der, hemen devam edersin.</p></details>
+    <details><summary data-t="q4">Reklam ve satın alma nasıl?</summary><p data-t="a4">Oyun reklam içerir. Ödüllü reklamlar isteğe bağlıdır. Tek seferlik “Reklamları kaldır” satın almasıyla reklamlar kapanır. Coin satılmaz; oynayarak ve ödüllü reklamla kazanılır.</p></details>
+    <details><summary data-t="q5">Renkleri ayırt etmekte zorlanıyorum, oynayabilir miyim?</summary><p data-t="a5">Evet. Ayarlarda renk körlüğüne uygun görünüm var; taşlara küçük şekil işaretleri eklenir.</p></details>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/icon.png" alt="" width="84" height="84">
+  <p class="bye" data-t="bye">Bir tabak, bir bulmaca.</p>
+  <p class="cta"><span class="badge" data-t="soon">Yakında Google Play’de</span></p>
+  <p class="legal"><a id="privacy" href="https://mustafaemirkocyigitt.github.io/cini-legal/privacy-tr.html" data-t="privacy">Gizlilik politikası</a><span>© 2026 Cinimo</span></p>
+</footer>
+
+<dialog id="viewer">
+  <img id="big" alt="" width="720" height="720">
+  <p><strong id="pname"></strong><span id="pchapter"></span></p>
+  <div>
+    <button type="button" id="prev" data-t="prev">Önceki</button>
+    <button type="button" id="close" data-t="close">Kapat</button>
+    <button type="button" id="next" data-t="next">Sonraki</button>
+  </div>
+</dialog>
+
+<script src="assets/plates.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
