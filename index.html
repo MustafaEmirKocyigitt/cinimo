@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://mustafaemirkocyigitt.github.io/cinimo/assets/share_tr.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
-<meta property="og:image:alt" content="Cinimo adı, çini tabaklar ve lale desenli çiniler">
+<meta property="og:image:alt" content="Cinimo adı ve oyundan üç ekran: tahta, hazine sandığı, Haftanın dizisi">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://mustafaemirkocyigitt.github.io/cinimo/">
 <meta name="theme-color" content="#123469">
@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preload" href="assets/Nunito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3e8ac92f">
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">İçeriğe geç</a>
@@ -31,7 +31,14 @@
     <a href="#kendi-tabagin" data-t="navOwn">Kendi tabağın</a>
     <a href="#tabaklar" data-t="navPlates">Tabaklar</a>
     <a href="#sorular" data-t="navFaq">Sorular</a>
-    <button class="lang" type="button" id="lang" lang="en">English</button>
+    <select class="lang" id="lang" aria-label="Dil / Language">
+      <option value="tr" lang="tr">Türkçe</option>
+      <option value="en" lang="en">English</option>
+      <option value="es" lang="es">Español</option>
+      <option value="pt" lang="pt">Português</option>
+      <option value="de" lang="de">Deutsch</option>
+      <option value="fr" lang="fr">Français</option>
+    </select>
   </div>
 </nav>
 
@@ -141,6 +148,22 @@
     <div class="plates" id="plates"></div>
   </section>
 
+  <section class="weekly" id="haftanin-dizisi">
+    <div>
+      <h2 data-t="weeklyTitle">Haftanın dizisi</h2>
+      <p class="sub" data-t="weekly">Her hafta tek bir kural üzerine beş tahta. 20. seviyeden sonra açılır.</p>
+      <dl>
+        <div><dt data-t="k1t">Rahattan zora</dt><dd data-t="k1">İki rahat, iki orta, bir zor tahta. Sırayla boyarsın; dizi bitene kadar seni bekler.</dd></div>
+        <div><dt data-t="k2t">Sonunda bir tabak hakkı</dt><dd data-t="k2">Beş tahtayı da boyayınca desenini ve rengini seçtiğin bir tabak fırına girer.</dd></div>
+        <div><dt data-t="k3t">Bölüm sandığı</dt><dd data-t="k3">Her on seviyede bir hazine odasındaki sandık açılır: coin ve güçlendirici.</dd></div>
+      </dl>
+    </div>
+    <div class="shots two">
+      <figure class="phone"><img data-screen="weekly" src="assets/screen_tr_weekly.webp" alt="Haftanın dizisi ekranı" loading="lazy" width="540" height="1126"></figure>
+      <figure class="phone"><img data-screen="chest" src="assets/screen_tr_chest.webp" alt="Hazine odasında açılan bölüm sandığı" loading="lazy" width="540" height="1126"></figure>
+    </div>
+  </section>
+
   <section class="more">
     <div class="shots">
       <figure class="phone"><img data-screen="home" src="assets/screen_tr_home.webp" alt="Ana ekran" loading="lazy" width="540" height="1169"></figure>
@@ -153,7 +176,7 @@
         <div><dt data-t="d1t">Günlük tabak</dt><dd data-t="d1">Her gün yeni bir bulmaca. Üst üste geldikçe serin büyür.</dd></div>
         <div><dt data-t="d2t">Görevler ve giriş ödülü</dt><dd data-t="d2">Her gün üç küçük hedef ve küçük bir ödül.</dd></div>
         <div><dt data-t="d3t">Takıldığında yardım</dt><dd data-t="d3">Geri al, İpucu ve Karıştır. Hakkın bitince coinle ya da istersen reklam izleyerek.</dd></div>
-        <div><dt data-t="d4t">Gözüne göre</dt><dd data-t="d4">Koyu tema ve renk körlüğüne uygun görünüm. Tek elle, dikey oynanır.</dd></div>
+        <div><dt data-t="d4t">Gözüne göre</dt><dd data-t="d4">Koyu tema ve renk körlüğüne uygun görünüm. Tek elle, dikey oynanır. Altı dilde.</dd></div>
       </dl>
     </div>
   </section>
@@ -185,6 +208,6 @@
 </dialog>
 
 <script src="assets/plates.js"></script>
-<script src="main.js"></script>
+<script src="main.js?v=3de9a5ec"></script>
 </body>
 </html>
