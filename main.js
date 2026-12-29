@@ -2,6 +2,14 @@
 
 const TEXT = {
   tr: {
+    home: "Ana sayfa",
+    moreRules: "Bütün kurallar ve ipuçları",
+    moreMotifs: "İznik çini desenleri ve yorumları",
+    locale: "tr_TR",
+    desc: "Çini tabağının halkalarını çevir, çinileri al, rafta üçle. Süresiz, çevrimdışı, düşündüren bir bulmaca.",
+    share: "Çini tabağının halkalarını çevir, çinileri al, rafta üçle.",
+    shareAlt: "Cinimo adı ve oyundan üç ekran: tahta, hazine sandığı, Haftanın dizisi",
+    suggest: "Türkçe sürüm",
     title: "Cinimo: Taş Eşleştirme",
     skip: "İçeriğe geç",
     navHow: "Nasıl oynanır",
@@ -86,6 +94,7 @@ const TEXT = {
     a5: "Evet. Ayarlarda renk körlüğüne uygun görünüm var; çinilere küçük şekil işaretleri eklenir.",
     bye: "Bir tabak, bir bulmaca.",
     privacy: "Gizlilik politikası",
+    notFound: "Sayfa bulunamadı",
     moves: (n) => `Hamle ${n}`,
     shelf: (n) => `Rafta ${n} çini`,
     ring: ['dış halka', 'iç halka'],
@@ -93,6 +102,14 @@ const TEXT = {
     screens: {"turn": "Üç halkalı oyun tahtası", "match": "Rafta iki aynı çini, üçüncüsü fırçada", "win": "Seviye tamamlandı kartı", "rule": "Kolsuz halka tanıtımı", "broken": "Rafta kırık çini", "make": "Tabak yapma sayfası", "out": "Fırından yeni çıkan tabak", "wall": "Çini duvarında asılı tabaklar", "home": "Ana ekran", "daily": "Günlük tabak", "dark": "Koyu temada ana ekran", "weekly": "Haftanın dizisi ekranı", "chest": "Hazine odasında açılan bölüm sandığı"},
   },
   en: {
+    home: "Home",
+    moreRules: "All the rules and tips",
+    moreMotifs: "Iznik tile motifs and how they are read",
+    locale: "en_US",
+    desc: "Turn the rings of a hand-painted ceramic plate, take the tiles and match three. A thoughtful offline puzzle with no timer.",
+    share: "Turn the rings of a ceramic plate, take the tiles and match three.",
+    shareAlt: "The Cinimo name and three screens from the game: board, treasure chest, weekly set",
+    suggest: "English version",
     title: "Cinimo: Tile Match Puzzle",
     skip: "Skip to content",
     navHow: "How to play",
@@ -177,6 +194,7 @@ const TEXT = {
     a5: "Yes. A colour-blind friendly look in settings adds small shape marks to the tiles.",
     bye: "One plate, one puzzle.",
     privacy: "Privacy policy",
+    notFound: "Page not found",
     moves: (n) => `Moves ${n}`,
     shelf: (n) => `${n} tiles on the shelf`,
     ring: ['outer ring', 'inner ring'],
@@ -184,6 +202,14 @@ const TEXT = {
     screens: {"turn": "Game board with three rings", "match": "Two alike on the shelf, the third at the brush", "win": "Level complete card", "rule": "The no-handle ring being introduced", "broken": "A broken tile on the shelf", "make": "The plate making page", "out": "A plate fresh from the kiln", "wall": "Plates hanging on the wall", "home": "Home screen", "daily": "Daily plate", "dark": "Home screen in the dark theme", "weekly": "The weekly set screen", "chest": "The chapter chest opening in the treasure room"},
   },
   es: {
+    home: "Inicio",
+    moreRules: "Todas las reglas y consejos (en inglés)",
+    moreMotifs: "Los motivos de la cerámica de Iznik (en inglés)",
+    locale: "es_ES",
+    desc: "Gira los anillos de un plato de cerámica, toma los azulejos y junta tres. Un puzzle para pensar, sin reloj y sin conexión.",
+    share: "Gira los anillos de un plato de cerámica, toma los azulejos y junta tres.",
+    shareAlt: "El nombre Cinimo y tres pantallas del juego: tablero, cofre del tesoro, colección semanal",
+    suggest: "Versión en español",
     title: "Cinimo: Puzzle de Azulejos",
     skip: "Saltar al contenido",
     navHow: "Cómo se juega",
@@ -275,6 +301,14 @@ const TEXT = {
     screens: {"turn": "Tablero con tres anillos", "match": "Dos iguales en el estante y el tercero en el pincel", "win": "Tarjeta de nivel completado", "rule": "Presentación del anillo sin asa", "broken": "Un azulejo roto en el estante", "make": "La página para crear un plato", "out": "Un plato recién salido del horno", "wall": "Platos colgados en la pared", "home": "Pantalla principal", "daily": "Plato del día", "dark": "Pantalla principal en tema oscuro", "weekly": "Pantalla de la colección semanal", "chest": "El cofre de capítulo en la sala del tesoro"},
   },
   pt: {
+    home: "Início",
+    moreRules: "Todas as regras e dicas (em inglês)",
+    moreMotifs: "Os motivos da cerâmica de Iznik (em inglês)",
+    locale: "pt_BR",
+    desc: "Gire os anéis de um prato de cerâmica, pegue os azulejos e junte três. Um puzzle para pensar, sem relógio e offline.",
+    share: "Gire os anéis de um prato de cerâmica, pegue os azulejos e junte três.",
+    shareAlt: "O nome Cinimo e três telas do jogo: tabuleiro, baú do tesouro, coleção da semana",
+    suggest: "Versão em português",
     title: "Cinimo: Puzzle de Azulejos",
     skip: "Pular para o conteúdo",
     navHow: "Como jogar",
@@ -366,6 +400,14 @@ const TEXT = {
     screens: {"turn": "Tabuleiro com três anéis", "match": "Dois iguais na prateleira e o terceiro no pincel", "win": "Cartão de nível concluído", "rule": "Apresentação do anel sem alça", "broken": "Um azulejo quebrado na prateleira", "make": "A página de criar um prato", "out": "Um prato recém-saído do forno", "wall": "Pratos pendurados no mural", "home": "Tela inicial", "daily": "Prato do dia", "dark": "Tela inicial no tema escuro", "weekly": "Tela da coleção da semana", "chest": "O baú do capítulo na sala do tesouro"},
   },
   de: {
+    home: "Startseite",
+    moreRules: "Alle Regeln und Tipps (auf Englisch)",
+    moreMotifs: "Motive der Iznik-Fliesen (auf Englisch)",
+    locale: "de_DE",
+    desc: "Dreh die Ringe eines Keramiktellers, nimm die Fliesen und sammle drei gleiche. Ein Puzzle zum Nachdenken, offline und ohne Uhr.",
+    share: "Dreh die Ringe eines Keramiktellers, nimm die Fliesen und sammle drei gleiche.",
+    shareAlt: "Der Name Cinimo und drei Bildschirme aus dem Spiel: Brett, Schatztruhe, Wochen-Reihe",
+    suggest: "Deutsche Version",
     title: "Cinimo: Fliesen-Match Puzzle",
     skip: "Zum Inhalt springen",
     navHow: "So wird gespielt",
@@ -457,6 +499,14 @@ const TEXT = {
     screens: {"turn": "Spielbrett mit drei Ringen", "match": "Zwei gleiche im Regal, die dritte am Pinsel", "win": "Karte „Level geschafft“", "rule": "Vorstellung des Rings ohne Griff", "broken": "Eine zerbrochene Fliese im Regal", "make": "Die Seite zum Gestalten eines Tellers", "out": "Ein Teller frisch aus dem Ofen", "wall": "Teller an der Wand", "home": "Startbildschirm", "daily": "Tagesteller", "dark": "Startbildschirm im dunklen Design", "weekly": "Bildschirm der Wochen-Reihe", "chest": "Die Kapiteltruhe in der Schatzkammer"},
   },
   fr: {
+    home: "Accueil",
+    moreRules: "Toutes les règles et astuces (en anglais)",
+    moreMotifs: "Les motifs des carreaux d’Iznik (en anglais)",
+    locale: "fr_FR",
+    desc: "Tourne les anneaux d’une assiette en céramique, prends les carreaux et réunis-en trois. Un puzzle sans chrono, jouable hors ligne.",
+    share: "Tourne les anneaux d’une assiette en céramique, prends les carreaux et réunis-en trois.",
+    shareAlt: "Le nom Cinimo et trois écrans du jeu : plateau, coffre au trésor, collection de la semaine",
+    suggest: "Version française",
     title: "Cinimo : puzzle de carreaux",
     skip: "Aller au contenu",
     navHow: "Comment jouer",
@@ -551,10 +601,10 @@ const TEXT = {
 
 const $ = (id) => document.getElementById(id);
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-/* The browser's first language the site speaks, else English. */
-let lang = (navigator.languages?.length ? navigator.languages : [navigator.language || ''])
-  .map((l) => l.slice(0, 2).toLowerCase())
-  .find((l) => Object.hasOwn(TEXT, l)) ?? 'en';
+/* Each language is its own page (build.mjs writes it with the texts in place). */
+const lang = document.documentElement.lang.slice(0, 2);
+/* Pages sit at different depths; asset paths start where this script lives. */
+const BASE = new URL('.', document.currentScript.src).href;
 
 /* ---------- playable plate: the game's own rules, two rings with handles ---------- */
 const MOTIFS = ['lale', 'karanfil', 'nar', 'uzum'];
@@ -565,7 +615,7 @@ const RINGS = [
 const CAPACITY = 5;
 let tiles = [], shelf = [], moves = 0, busy = false, over = null, blocked = false, round = 0;
 
-const src = (motif) => `assets/m_${motif}.webp`;
+const src = (motif) => `${BASE}assets/m_${motif}.webp`;
 const pause = (ms) => new Promise((done) => setTimeout(done, still ? 0 : ms));
 
 function newPlate() {
@@ -762,7 +812,8 @@ let shown = 0;
 $('plates').replaceChildren(...Array.from({ length: COUNT }, (_, i) => {
   const button = document.createElement('button');
   button.type = 'button';
-  button.innerHTML = `<img src="assets/plate_${pad(i)}.webp" alt="" width="320" height="320" loading="lazy">`;
+  button.setAttribute('aria-label', window.PLATES[lang][i]);
+  button.innerHTML = `<img src="${BASE}assets/plate_${pad(i)}.webp" alt="" width="320" height="320" loading="lazy">`;
   button.addEventListener('click', () => { show(i); $('viewer').showModal(); });
   return button;
 }));
@@ -770,7 +821,7 @@ $('plates').replaceChildren(...Array.from({ length: COUNT }, (_, i) => {
 function show(i) {
   shown = (i + COUNT) % COUNT;
   const name = window.PLATES[lang][shown];
-  $('big').src = `assets/big_${pad(shown)}.webp`;
+  $('big').src = `${BASE}assets/big_${pad(shown)}.webp`;
   $('big').alt = name;
   $('pname').textContent = name;
   $('pchapter').textContent = TEXT[lang].chapter.replace('{n}', shown + 1);
@@ -786,26 +837,37 @@ $('viewer').addEventListener('keydown', (e) => {
 });
 
 /* ---------- language ---------- */
-function setLang(next) {
-  lang = next;
-  const t = TEXT[lang];
-  document.documentElement.lang = lang;
-  document.title = t.title;
-  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t[el.dataset.t]; });
-  document.querySelectorAll('[data-screen]').forEach((el) => {
-    /* Screens exist in Turkish and English; the others show the English ones. */
-    el.src = `assets/screen_${lang === 'tr' ? 'tr' : 'en'}_${el.dataset.screen}.webp`;
-    el.alt = t.screens[el.dataset.screen];
+const picker = $('lang');
+addEventListener('click', (e) => { if (!picker.contains(e.target)) picker.open = false; });
+picker.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { picker.open = false; picker.querySelector('summary').focus(); }
+});
+
+/* No redirect: a visitor whose browser speaks another language gets an offer. */
+function suggest() {
+  const want = (navigator.languages?.length ? navigator.languages : [navigator.language || ''])
+    .map((l) => l.slice(0, 2).toLowerCase())
+    .find((l) => Object.hasOwn(TEXT, l)) ?? 'en';
+  if (want === lang) return;
+  try { if (localStorage.getItem('noSuggest')) return; } catch { /* storage blocked */ }
+  const bar = document.createElement('div');
+  bar.className = 'suggest';
+  bar.lang = want;
+  const link = document.createElement('a');
+  link.href = picker.querySelector(`a[lang|="${want}"]`).href;
+  link.textContent = TEXT[want].suggest;
+  const dismiss = document.createElement('button');
+  dismiss.type = 'button';
+  dismiss.textContent = '×';
+  dismiss.setAttribute('aria-label', TEXT[want].close);
+  dismiss.addEventListener('click', () => {
+    bar.remove();
+    try { localStorage.setItem('noSuggest', '1'); } catch { /* storage blocked */ }
   });
-  document.querySelectorAll('[data-level]').forEach((el) => { el.textContent = t.level.replace('{n}', el.dataset.level); });
-  $('plates').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-label', window.PLATES[lang][i]));
-  $('lang').value = lang;
-  $('privacy').href = $('privacy').href.replace(/privacy-\w\w/, `privacy-${lang === 'tr' ? 'tr' : 'en'}`);
-  drawText();
-  drawShelf();
-  if (over) finish(over);
+  bar.append(link, dismiss);
+  /* It floats on wide screens; on narrow ones it is a row above the game. */
+  document.querySelector('.hero-grid').prepend(bar);
 }
 
-$('lang').addEventListener('change', (e) => setLang(e.target.value));
 newPlate();
-setLang(lang);
+suggest();

@@ -5,7 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cinimo: Taş Eşleştirme</title>
 <meta name="description" content="Çini tabağının halkalarını çevir, çinileri al, rafta üçle. Süresiz, çevrimdışı, düşündüren bir bulmaca.">
+<link rel="canonical" href="https://cinimo.app/">
+<link rel="alternate" hreflang="tr" href="https://cinimo.app/">
+<link rel="alternate" hreflang="en" href="https://cinimo.app/en/">
+<link rel="alternate" hreflang="es" href="https://cinimo.app/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/">
+<link rel="alternate" hreflang="de" href="https://cinimo.app/de/">
+<link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/">
+<link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Cinimo">
+<meta property="og:url" content="https://cinimo.app/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:title" content="Cinimo: Taş Eşleştirme">
 <meta property="og:description" content="Çini tabağının halkalarını çevir, çinileri al, rafta üçle.">
 <meta property="og:image" content="https://cinimo.app/assets/share_tr.jpg">
@@ -13,13 +29,13 @@
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="Cinimo adı ve oyundan üç ekran: tahta, hazine sandığı, Haftanın dizisi">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://cinimo.app/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"Cinimo","url":"https://cinimo.app/"},{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Cinimo","url":"https://cinimo.app/","description":"Çini tabağının halkalarını çevir, çinileri al, rafta üçle. Süresiz, çevrimdışı, düşündüren bir bulmaca.","inLanguage":"tr","image":"https://cinimo.app/assets/share_tr.jpg","operatingSystem":"Android, iOS","applicationCategory":"GameApplication"}]</script>
 <meta name="theme-color" content="#123469">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preload" href="assets/Nunito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=3e8ac92f">
+<link rel="stylesheet" href="styles.css?v=c8386b01">
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">İçeriğe geç</a>
@@ -31,14 +47,7 @@
     <a href="#kendi-tabagin" data-t="navOwn">Kendi tabağın</a>
     <a href="#tabaklar" data-t="navPlates">Tabaklar</a>
     <a href="#sorular" data-t="navFaq">Sorular</a>
-    <select class="lang" id="lang" aria-label="Dil / Language">
-      <option value="tr" lang="tr">Türkçe</option>
-      <option value="en" lang="en">English</option>
-      <option value="es" lang="es">Español</option>
-      <option value="pt" lang="pt">Português</option>
-      <option value="de" lang="de">Deutsch</option>
-      <option value="fr" lang="fr">Français</option>
-    </select>
+    <details class="lang" id="lang"><summary aria-label="Dil / Language: Türkçe">Türkçe</summary><ul><li><a href="./" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li><li><a href="en/" hreflang="en" lang="en">English</a></li><li><a href="es/" hreflang="es" lang="es">Español</a></li><li><a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="fr/" hreflang="fr" lang="fr">Français</a></li></ul></details>
   </div>
 </nav>
 
@@ -103,6 +112,7 @@
         <p data-t="s3">Tabak boşalınca seviye biter. Ne kadar az hamle, o kadar çok yıldız.</p>
       </li>
     </ol>
+    <p class="read-more"><a data-page="how" href="nasil-oynanir/" data-t="moreRules">Bütün kurallar ve ipuçları</a></p>
   </section>
 
   <section class="rules" id="kurallar">
@@ -146,6 +156,7 @@
       <p data-t="wall">Yakından bakmak için bir tabağa dokun.</p>
     </div>
     <div class="plates" id="plates"></div>
+    <p class="read-more"><a data-page="motifs" href="iznik-cini-desenleri/" data-t="moreMotifs">İznik çini desenleri ve yorumları</a></p>
   </section>
 
   <section class="weekly" id="haftanin-dizisi">
@@ -194,7 +205,7 @@
 <footer>
   <img src="assets/icon.png" alt="" width="84" height="84" loading="lazy">
   <p class="bye" data-t="bye">Bir tabak, bir bulmaca.</p>
-  <p class="legal"><a id="privacy" href="https://mustafaemirkocyigitt.github.io/cini-legal/privacy-tr.html" data-t="privacy">Gizlilik politikası</a><span>© 2026 Cinimo</span></p>
+  <p class="legal"><a id="privacy" href="https://mustafaemirkocyigitt.github.io/cini-legal/privacy-tr.html" data-t="privacy">Gizlilik politikası</a><a href="mailto:info@cinimo.app">info@cinimo.app</a><span>© 2026 Cinimo</span></p>
 </footer>
 
 <dialog id="viewer" aria-labelledby="pname">
@@ -208,6 +219,6 @@
 </dialog>
 
 <script src="assets/plates.js"></script>
-<script src="main.js?v=3de9a5ec"></script>
+<script src="main.js?v=d25c8872"></script>
 </body>
 </html>

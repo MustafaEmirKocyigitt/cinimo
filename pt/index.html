@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinimo: Puzzle de Azulejos</title>
+<meta name="description" content="Gire os anéis de um prato de cerâmica, pegue os azulejos e junte três. Um puzzle para pensar, sem relógio e offline.">
+<link rel="canonical" href="https://cinimo.app/pt/">
+<link rel="alternate" hreflang="tr" href="https://cinimo.app/">
+<link rel="alternate" hreflang="en" href="https://cinimo.app/en/">
+<link rel="alternate" hreflang="es" href="https://cinimo.app/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/">
+<link rel="alternate" hreflang="de" href="https://cinimo.app/de/">
+<link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/">
+<link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cinimo">
+<meta property="og:url" content="https://cinimo.app/pt/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="Cinimo: Puzzle de Azulejos">
+<meta property="og:description" content="Gire os anéis de um prato de cerâmica, pegue os azulejos e junte três.">
+<meta property="og:image" content="https://cinimo.app/assets/share_en.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="O nome Cinimo e três telas do jogo: tabuleiro, baú do tesouro, coleção da semana">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Cinimo","url":"https://cinimo.app/pt/","description":"Gire os anéis de um prato de cerâmica, pegue os azulejos e junte três. Um puzzle para pensar, sem relógio e offline.","inLanguage":"pt-BR","image":"https://cinimo.app/assets/share_en.jpg","operatingSystem":"Android, iOS","applicationCategory":"GameApplication"}]</script>
+<meta name="theme-color" content="#123469">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preload" href="../assets/Nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=c8386b01">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Pular para o conteúdo</a>
+
+<nav class="top" id="top">
+  <a class="brand" href="#"><img src="../assets/icon.png" alt="" width="40" height="40"><span>Cinimo</span></a>
+  <div class="links">
+    <a href="#oyun" data-t="navHow">Como jogar</a>
+    <a href="#kendi-tabagin" data-t="navOwn">Seu próprio prato</a>
+    <a href="#tabaklar" data-t="navPlates">Pratos</a>
+    <a href="#sorular" data-t="navFaq">Perguntas</a>
+    <details class="lang" id="lang"><summary aria-label="Dil / Language: Português">Português</summary><ul><li><a href="../" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="pitch">
+      <h1 data-t="h1">Gire o anel, pegue o azulejo, junte três.</h1>
+      <p class="lead" data-t="lead">Um puzzle para pensar, em pratos de cerâmica pintados à mão. Sem relógio; cada jogada é você quem escolhe.</p>
+      <p class="cta"><a class="badge" href="#dene" data-t="cta">Experimente aqui</a><span class="later" data-t="status">Em preparação para Android e iPhone.</span></p>
+      <ul class="facts">
+        <li data-t="f1">Funciona offline</li>
+        <li data-t="f2">Sem vidas nem energia</li>
+        <li data-t="f3">Moedas não são vendidas</li>
+      </ul>
+    </div>
+
+    <div class="demo" id="dene">
+      <div class="demo-bar">
+        <p id="say" aria-live="polite">Toque num azulejo ou deslize um anel para o lado. Junte três iguais.</p>
+        <span class="moves" id="moves">Jogadas 0</span>
+      </div>
+      <div class="plate" id="plate" role="group" aria-label="Prato jogável. As setas esquerda e direita giram o anel do azulejo selecionado.">
+        <img class="rim" src="../assets/hero_plate.webp" alt="" width="760" height="760" fetchpriority="high">
+        <div class="well" aria-hidden="true"></div>
+        <div class="brushline" aria-hidden="true"></div>
+        <img class="rosette" src="../assets/m_rozet.webp" alt="" width="192" height="192">
+        <div id="ring"></div>
+        <button class="brush" id="brush" type="button" aria-label="Pegar o azulejo do pincel"><svg viewBox="0 0 40 120" aria-hidden="true">
+          <path d="M20 0C27 14 31 24 28 34H12C9 24 13 14 20 0Z" fill="#1F4E9C"/>
+          <rect x="11" y="33" width="18" height="17" rx="3" fill="#E6A935"/>
+          <path d="M13 50h14l-3 66a4 4 0 0 1-8 0Z" fill="#7A5A2E"/>
+        </svg></button>
+        <div class="done" id="done" hidden>
+          <strong id="doneText"></strong>
+          <button type="button" id="again" data-t="again">Novo prato</button>
+        </div>
+      </div>
+      <div class="shelf" id="shelf" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<div class="frieze" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="how" id="oyun">
+    <h2 data-t="howTitle">Fácil de aprender, faz pensar</h2>
+    <ol>
+      <li>
+        <figure class="phone"><img data-screen="turn" src="../assets/screen_en_turn.webp" alt="Tabuleiro com três anéis" loading="lazy" width="540" height="1169"></figure>
+        <h3 data-t="s1t">Gire o anel</h3>
+        <p data-t="s1">Para alcançar um azulejo de dentro, leve uma vaga do anel de fora até o pincel.</p>
+      </li>
+      <li>
+        <figure class="phone"><img data-screen="match" src="../assets/screen_en_match.webp" alt="Dois iguais na prateleira e o terceiro no pincel" loading="lazy" width="540" height="1169"></figure>
+        <h3 data-t="s2t">Junte três na prateleira</h3>
+        <p data-t="s2">Três azulejos iguais na prateleira somem. O espaço é pouco: escolha bem a ordem.</p>
+      </li>
+      <li>
+        <figure class="phone"><img data-screen="win" src="../assets/screen_en_win.webp" alt="Cartão de nível concluído" loading="lazy" width="540" height="1169"></figure>
+        <h3 data-t="s3t">Termine em poucas jogadas</h3>
+        <p data-t="s3">Esvazie o prato para vencer o nível. Quanto menos jogadas, mais estrelas.</p>
+      </li>
+    </ol>
+    <p class="read-more"><a data-page="how" href="../en/how-to-play/" hreflang="en" data-t="moreRules">Todas as regras e dicas (em inglês)</a></p>
+  </section>
+
+  <section class="rules" id="kurallar">
+    <div class="shots two">
+      <figure class="phone"><img data-screen="rule" src="../assets/screen_en_rule.webp" alt="Apresentação do anel sem alça" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="broken" src="../assets/screen_en_broken.webp" alt="Um azulejo quebrado na prateleira" loading="lazy" width="540" height="1169"></figure>
+    </div>
+    <div>
+      <h2 data-t="rulesTitle">Regras novas pelo caminho</h2>
+      <p class="sub" data-t="rules">Cada regra chega com um nível fácil e depois se junta às outras.</p>
+      <dl class="steps">
+        <div><dt><span data-t="r1t">Sem alça</span> <small data-level="6">Nível 6</small></dt><dd data-t="r1">Não gira sozinho. Gire o anel ligado a ele e ele vai junto.</dd></div>
+        <div><dt><span data-t="r2t">Azulejo quebrado</span> <small data-level="12">Nível 12</small></dt><dd data-t="r2">Ocupa espaço na prateleira. Cada trio remove um.</dd></div>
+        <div><dt><span data-t="r3t">Azulejo com gelo</span> <small data-level="18">Nível 18</small></dt><dd data-t="r3">Pegue o azulejo ao lado e o gelo derrete.</dd></div>
+        <div><dt><span data-t="r4t">Três anéis</span> <small data-level="24">Nível 24</small></dt><dd data-t="r4">De fora para dentro, pense em três camadas.</dd></div>
+        <div><dt><span data-t="r5t">Selo</span> <small data-level="61">Nível 61</small></dt><dd data-t="r5">Junte os três azulejos-chave para abrir o anel selado.</dd></div>
+        <div><dt><span data-t="r6t">Ordem do forno</span> <small data-level="81">Nível 81</small></dt><dd data-t="r6">Complete os trios na ordem pedida.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="own" id="kendi-tabagin">
+    <div>
+      <h2 data-t="ownTitle">Faça seu próprio prato</h2>
+      <p class="sub" data-t="own">Escolha o desenho e a cor e leve ao forno. Ele assa conforme você vence níveis, nunca pelo relógio. Quando sai, vai para o seu mural.</p>
+      <dl>
+        <div><dt data-t="o1t">24 desenhos, 12 cores</dt><dd data-t="o1">Você começa com três desenhos, e cada capítulo concluído abre mais um.</dd></div>
+        <div><dt data-t="o2t">O primeiro prato é presente</dt><dd data-t="o2">Os próximos você faz com as moedas que ganha jogando.</dd></div>
+      </dl>
+    </div>
+    <div class="shots">
+      <figure class="phone"><img data-screen="make" src="../assets/screen_en_make.webp" alt="A página de criar um prato" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="out" src="../assets/screen_en_out.webp" alt="Um prato recém-saído do forno" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="wall" src="../assets/screen_en_wall.webp" alt="Pratos pendurados no mural" loading="lazy" width="540" height="1169"></figure>
+    </div>
+  </section>
+
+  <section class="wall" id="tabaklar">
+    <div class="wall-head">
+      <h2 data-t="wallTitle">Os 24 desenhos</h2>
+      <p data-t="wall">Toque num prato para ver de perto.</p>
+    </div>
+    <div class="plates" id="plates"></div>
+    <p class="read-more"><a data-page="motifs" href="../en/iznik-tile-motifs/" hreflang="en" data-t="moreMotifs">Os motivos da cerâmica de Iznik (em inglês)</a></p>
+  </section>
+
+  <section class="weekly" id="haftanin-dizisi">
+    <div>
+      <h2 data-t="weeklyTitle">Coleção da semana</h2>
+      <p class="sub" data-t="weekly">Cinco tabuleiros com uma mesma regra, novos a cada semana. Abre depois do nível 20.</p>
+      <dl>
+        <div><dt data-t="k1t">Do fácil ao difícil</dt><dd data-t="k1">Dois fáceis, dois médios e um difícil. Você pinta em ordem; a coleção espera até você terminar.</dd></div>
+        <div><dt data-t="k2t">Um prato no final</dt><dd data-t="k2">Pinte os cinco e asse mais um prato, com o desenho e a cor que você escolher.</dd></div>
+        <div><dt data-t="k3t">Baú do capítulo</dt><dd data-t="k3">A cada dez níveis um baú se abre na sala do tesouro: moedas e um reforço.</dd></div>
+      </dl>
+    </div>
+    <div class="shots two">
+      <figure class="phone"><img data-screen="weekly" src="../assets/screen_en_weekly.webp" alt="Tela da coleção da semana" loading="lazy" width="540" height="1126"></figure>
+      <figure class="phone"><img data-screen="chest" src="../assets/screen_en_chest.webp" alt="O baú do capítulo na sala do tesouro" loading="lazy" width="540" height="1126"></figure>
+    </div>
+  </section>
+
+  <section class="more">
+    <div class="shots">
+      <figure class="phone"><img data-screen="home" src="../assets/screen_en_home.webp" alt="Tela inicial" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="daily" src="../assets/screen_en_daily.webp" alt="Prato do dia" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="dark" src="../assets/screen_en_dark.webp" alt="Tela inicial no tema escuro" loading="lazy" width="540" height="1169"></figure>
+    </div>
+    <div>
+      <h2 data-t="moreTitle">Um prato para cada dia</h2>
+      <dl>
+        <div><dt data-t="d1t">Prato do dia</dt><dd data-t="d1">Um puzzle novo todo dia. Volte dia após dia e sua sequência cresce.</dd></div>
+        <div><dt data-t="d2t">Missões e recompensas de login</dt><dd data-t="d2">Três pequenas metas por dia e uma pequena recompensa.</dd></div>
+        <div><dt data-t="d3t">Ajuda quando travar</dt><dd data-t="d3">Desfazer, Dica e Misturar. Quando acabam, use moedas ou, se quiser, veja um anúncio.</dd></div>
+        <div><dt data-t="d4t">Confortável para os olhos</dt><dd data-t="d4">Tema escuro e um visual pensado para daltônicos. Na vertical, com uma mão, em seis idiomas.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="faq" id="sorular">
+    <h2 data-t="faqTitle">Perguntas frequentes</h2>
+    <details><summary data-t="q1">Onde baixar?</summary><p data-t="a1">O jogo ainda não está nas lojas. Primeiro sai para Android, depois para iPhone.</p></details>
+    <details><summary data-t="q2">Precisa de internet?</summary><p data-t="a2">Não. Todos os níveis funcionam offline. Só anúncios e compras precisam de conexão.</p></details>
+    <details><summary data-t="q3">Existem vidas ou energia?</summary><p data-t="a3">Não. Se perder um nível, toque em “Tentar de novo” e continue na hora.</p></details>
+    <details><summary data-t="q4">Como são os anúncios e as compras?</summary><p data-t="a4">O jogo tem anúncios. Os anúncios com recompensa são opcionais. “Remover anúncios” é um pagamento único que tira os anúncios entre os níveis; os vídeos com recompensa continuam opcionais. Moedas não são vendidas: você ganha jogando e com anúncios com recompensa.</p></details>
+    <details><summary data-t="q5">Tenho dificuldade com cores. Posso jogar?</summary><p data-t="a5">Sim. Nos ajustes há um visual para daltônicos que acrescenta pequenas formas aos azulejos.</p></details>
+  </section>
+</main>
+
+<footer>
+  <img src="../assets/icon.png" alt="" width="84" height="84" loading="lazy">
+  <p class="bye" data-t="bye">Um prato, um puzzle.</p>
+  <p class="legal"><a id="privacy" href="https://mustafaemirkocyigitt.github.io/cini-legal/privacy-en.html" data-t="privacy">Política de privacidade (em inglês)</a><a href="mailto:info@cinimo.app">info@cinimo.app</a><span>© 2026 Cinimo</span></p>
+</footer>
+
+<dialog id="viewer" aria-labelledby="pname">
+  <img id="big" alt="" width="720" height="720">
+  <p><strong id="pname"></strong><span id="pchapter"></span></p>
+  <div>
+    <button type="button" id="prev" data-t="prev">Anterior</button>
+    <button type="button" id="close" data-t="close">Fechar</button>
+    <button type="button" id="next" data-t="next">Próximo</button>
+  </div>
+</dialog>
+
+<script src="../assets/plates.js"></script>
+<script src="../main.js?v=d25c8872"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinimo: Fliesen-Match Puzzle</title>
+<meta name="description" content="Dreh die Ringe eines Keramiktellers, nimm die Fliesen und sammle drei gleiche. Ein Puzzle zum Nachdenken, offline und ohne Uhr.">
+<link rel="canonical" href="https://cinimo.app/de/">
+<link rel="alternate" hreflang="tr" href="https://cinimo.app/">
+<link rel="alternate" hreflang="en" href="https://cinimo.app/en/">
+<link rel="alternate" hreflang="es" href="https://cinimo.app/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/">
+<link rel="alternate" hreflang="de" href="https://cinimo.app/de/">
+<link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/">
+<link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cinimo">
+<meta property="og:url" content="https://cinimo.app/de/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="Cinimo: Fliesen-Match Puzzle">
+<meta property="og:description" content="Dreh die Ringe eines Keramiktellers, nimm die Fliesen und sammle drei gleiche.">
+<meta property="og:image" content="https://cinimo.app/assets/share_en.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Der Name Cinimo und drei Bildschirme aus dem Spiel: Brett, Schatztruhe, Wochen-Reihe">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Cinimo","url":"https://cinimo.app/de/","description":"Dreh die Ringe eines Keramiktellers, nimm die Fliesen und sammle drei gleiche. Ein Puzzle zum Nachdenken, offline und ohne Uhr.","inLanguage":"de","image":"https://cinimo.app/assets/share_en.jpg","operatingSystem":"Android, iOS","applicationCategory":"GameApplication"}]</script>
+<meta name="theme-color" content="#123469">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preload" href="../assets/Nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=c8386b01">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Zum Inhalt springen</a>
+
+<nav class="top" id="top">
+  <a class="brand" href="#"><img src="../assets/icon.png" alt="" width="40" height="40"><span>Cinimo</span></a>
+  <div class="links">
+    <a href="#oyun" data-t="navHow">So wird gespielt</a>
+    <a href="#kendi-tabagin" data-t="navOwn">Eigener Teller</a>
+    <a href="#tabaklar" data-t="navPlates">Teller</a>
+    <a href="#sorular" data-t="navFaq">Fragen</a>
+    <details class="lang" id="lang"><summary aria-label="Dil / Language: Deutsch">Deutsch</summary><ul><li><a href="../" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../de/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="pitch">
+      <h1 data-t="h1">Ring drehen, Fliese nehmen, drei sammeln.</h1>
+      <p class="lead" data-t="lead">Ein Puzzle zum Nachdenken auf handbemalten Keramiktellern. Keine Uhr; jeden Zug wählst du selbst.</p>
+      <p class="cta"><a class="badge" href="#dene" data-t="cta">Hier ausprobieren</a><span class="later" data-t="status">Für Android und iPhone in Arbeit.</span></p>
+      <ul class="facts">
+        <li data-t="f1">Offline spielbar</li>
+        <li data-t="f2">Keine Leben, keine Energie</li>
+        <li data-t="f3">Keine Münzen zu kaufen</li>
+      </ul>
+    </div>
+
+    <div class="demo" id="dene">
+      <div class="demo-bar">
+        <p id="say" aria-live="polite">Tippe eine Fliese an oder zieh einen Ring zur Seite. Sammle drei gleiche.</p>
+        <span class="moves" id="moves">Züge 0</span>
+      </div>
+      <div class="plate" id="plate" role="group" aria-label="Spielbarer Teller. Die Pfeiltasten links und rechts drehen den Ring der gewählten Fliese.">
+        <img class="rim" src="../assets/hero_plate.webp" alt="" width="760" height="760" fetchpriority="high">
+        <div class="well" aria-hidden="true"></div>
+        <div class="brushline" aria-hidden="true"></div>
+        <img class="rosette" src="../assets/m_rozet.webp" alt="" width="192" height="192">
+        <div id="ring"></div>
+        <button class="brush" id="brush" type="button" aria-label="Fliese am Pinsel nehmen"><svg viewBox="0 0 40 120" aria-hidden="true">
+          <path d="M20 0C27 14 31 24 28 34H12C9 24 13 14 20 0Z" fill="#1F4E9C"/>
+          <rect x="11" y="33" width="18" height="17" rx="3" fill="#E6A935"/>
+          <path d="M13 50h14l-3 66a4 4 0 0 1-8 0Z" fill="#7A5A2E"/>
+        </svg></button>
+        <div class="done" id="done" hidden>
+          <strong id="doneText"></strong>
+          <button type="button" id="again" data-t="again">Neuer Teller</button>
+        </div>
+      </div>
+      <div class="shelf" id="shelf" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<div class="frieze" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="how" id="oyun">
+    <h2 data-t="howTitle">Leicht zu lernen, gut zum Grübeln</h2>
+    <ol>
+      <li>
+        <figure class="phone"><img data-screen="turn" src="../assets/screen_en_turn.webp" alt="Spielbrett mit drei Ringen" loading="lazy" width="540" height="1169"></figure>
+        <h3 data-t="s1t">Ring drehen</h3>
+        <p data-t="s1">Um eine innere Fliese zu erreichen, bring eine Lücke im äußeren Ring zum Pinsel.</p>
+      </li>
+      <li>
+        <figure class="phone"><img data-screen="match" src="../assets/screen_en_match.webp" alt="Zwei gleiche im Regal, die dritte am Pinsel" loading="lazy" width="540" height="1169"></figure>
+        <h3 data-t="s2t">Drei Gleiche im Regal</h3>
+        <p data-t="s2">Drei gleiche Fliesen im Regal verschwinden. Der Platz ist knapp: Wähl die Reihenfolge gut.</p>
+      </li>
+      <li>
+        <figure class="phone"><img data-screen="win" src="../assets/screen_en_win.webp" alt="Karte „Level geschafft“" loading="lazy" width="540" height="1169"></figure>
+        <h3 data-t="s3t">In wenigen Zügen fertig</h3>
+        <p data-t="s3">Räum den Teller leer, um das Level zu schaffen. Je weniger Züge, desto mehr Sterne.</p>
+      </li>
+    </ol>
+    <p class="read-more"><a data-page="how" href="../en/how-to-play/" hreflang="en" data-t="moreRules">Alle Regeln und Tipps (auf Englisch)</a></p>
+  </section>
+
+  <section class="rules" id="kurallar">
+    <div class="shots two">
+      <figure class="phone"><img data-screen="rule" src="../assets/screen_en_rule.webp" alt="Vorstellung des Rings ohne Griff" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="broken" src="../assets/screen_en_broken.webp" alt="Eine zerbrochene Fliese im Regal" loading="lazy" width="540" height="1169"></figure>
+    </div>
+    <div>
+      <h2 data-t="rulesTitle">Unterwegs kommen neue Regeln</h2>
+      <p class="sub" data-t="rules">Jede Regel beginnt mit einem leichten Level und mischt sich dann mit den anderen.</p>
+      <dl class="steps">
+        <div><dt><span data-t="r1t">Ohne Griff</span> <small data-level="6">Level 6</small></dt><dd data-t="r1">Er dreht sich nicht allein. Dreh den verbundenen Ring, dann dreht er mit.</dd></div>
+        <div><dt><span data-t="r2t">Zerbrochene Fliese</span> <small data-level="12">Level 12</small></dt><dd data-t="r2">Sie belegt Platz im Regal. Jeder Drilling räumt eine weg.</dd></div>
+        <div><dt><span data-t="r3t">Fliese im Eis</span> <small data-level="18">Level 18</small></dt><dd data-t="r3">Nimm die Fliese daneben, dann schmilzt das Eis.</dd></div>
+        <div><dt><span data-t="r4t">Drei Ringe</span> <small data-level="24">Level 24</small></dt><dd data-t="r4">Von außen nach innen: drei Ebenen im Kopf behalten.</dd></div>
+        <div><dt><span data-t="r5t">Siegel</span> <small data-level="61">Level 61</small></dt><dd data-t="r5">Sammle die drei Schlüsselfliesen, um den versiegelten Ring zu öffnen.</dd></div>
+        <div><dt><span data-t="r6t">Brennfolge</span> <small data-level="81">Level 81</small></dt><dd data-t="r6">Vervollständige die Drillinge in der verlangten Reihenfolge.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="own" id="kendi-tabagin">
+    <div>
+      <h2 data-t="ownTitle">Gestalte deinen eigenen Teller</h2>
+      <p class="sub" data-t="own">Wähl Muster und Farbe und gib ihn in den Ofen. Er brennt, während du Level schaffst, nie nach der Uhr. Danach hängt er an deiner Wand.</p>
+      <dl>
+        <div><dt data-t="o1t">24 Muster, 12 Farben</dt><dd data-t="o1">Du beginnst mit drei Mustern, jedes geschaffte Kapitel öffnet ein weiteres.</dd></div>
+        <div><dt data-t="o2t">Der erste Teller ist geschenkt</dt><dd data-t="o2">Die nächsten machst du mit Münzen, die du beim Spielen verdienst.</dd></div>
+      </dl>
+    </div>
+    <div class="shots">
+      <figure class="phone"><img data-screen="make" src="../assets/screen_en_make.webp" alt="Die Seite zum Gestalten eines Tellers" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="out" src="../assets/screen_en_out.webp" alt="Ein Teller frisch aus dem Ofen" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="wall" src="../assets/screen_en_wall.webp" alt="Teller an der Wand" loading="lazy" width="540" height="1169"></figure>
+    </div>
+  </section>
+
+  <section class="wall" id="tabaklar">
+    <div class="wall-head">
+      <h2 data-t="wallTitle">Alle 24 Muster</h2>
+      <p data-t="wall">Tippe einen Teller an, um ihn aus der Nähe zu sehen.</p>
+    </div>
+    <div class="plates" id="plates"></div>
+    <p class="read-more"><a data-page="motifs" href="../en/iznik-tile-motifs/" hreflang="en" data-t="moreMotifs">Motive der Iznik-Fliesen (auf Englisch)</a></p>
+  </section>
+
+  <section class="weekly" id="haftanin-dizisi">
+    <div>
+      <h2 data-t="weeklyTitle">Wochen-Reihe</h2>
+      <p class="sub" data-t="weekly">Fünf Bretter mit einer Regel, jede Woche neu. Sie öffnet sich nach Level 20.</p>
+      <dl>
+        <div><dt data-t="k1t">Von leicht bis schwer</dt><dd data-t="k1">Zwei leichte, zwei mittlere und ein schweres Brett. Du bemalst sie der Reihe nach; die Reihe wartet, bis du fertig bist.</dd></div>
+        <div><dt data-t="k2t">Am Ende ein Teller</dt><dd data-t="k2">Bemale alle fünf und brenn einen weiteren Teller, mit Muster und Farbe deiner Wahl.</dd></div>
+        <div><dt data-t="k3t">Kapiteltruhe</dt><dd data-t="k3">Alle zehn Level öffnet sich in der Schatzkammer eine Truhe: Münzen und ein Booster.</dd></div>
+      </dl>
+    </div>
+    <div class="shots two">
+      <figure class="phone"><img data-screen="weekly" src="../assets/screen_en_weekly.webp" alt="Bildschirm der Wochen-Reihe" loading="lazy" width="540" height="1126"></figure>
+      <figure class="phone"><img data-screen="chest" src="../assets/screen_en_chest.webp" alt="Die Kapiteltruhe in der Schatzkammer" loading="lazy" width="540" height="1126"></figure>
+    </div>
+  </section>
+
+  <section class="more">
+    <div class="shots">
+      <figure class="phone"><img data-screen="home" src="../assets/screen_en_home.webp" alt="Startbildschirm" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="daily" src="../assets/screen_en_daily.webp" alt="Tagesteller" loading="lazy" width="540" height="1169"></figure>
+      <figure class="phone"><img data-screen="dark" src="../assets/screen_en_dark.webp" alt="Startbildschirm im dunklen Design" loading="lazy" width="540" height="1169"></figure>
+    </div>
+    <div>
+      <h2 data-t="moreTitle">Jeden Tag ein Teller</h2>
+      <dl>
+        <div><dt data-t="d1t">Tagesteller</dt><dd data-t="d1">Jeden Tag ein neues Puzzle. Kommst du täglich wieder, wächst deine Serie.</dd></div>
+        <div><dt data-t="d2t">Aufgaben und Login-Belohnungen</dt><dd data-t="d2">Drei kleine Ziele am Tag und eine kleine Belohnung.</dd></div>
+        <div><dt data-t="d3t">Hilfe, wenn es hakt</dt><dd data-t="d3">Zurück, Tipp und Mischen. Sind sie aufgebraucht, nimm Münzen oder sieh auf Wunsch eine Werbung an.</dd></div>
+        <div><dt data-t="d4t">Angenehm fürs Auge</dt><dd data-t="d4">Dunkles Design und eine Ansicht für Farbsehschwäche. Hochformat, mit einer Hand, in sechs Sprachen.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="faq" id="sorular">
+    <h2 data-t="faqTitle">Häufige Fragen</h2>
+    <details><summary data-t="q1">Wo bekomme ich das Spiel?</summary><p data-t="a1">Das Spiel ist noch nicht in den Stores. Zuerst kommt Android, dann iPhone.</p></details>
+    <details><summary data-t="q2">Brauche ich Internet?</summary><p data-t="a2">Nein. Alle Level laufen offline. Nur Werbung und Käufe brauchen eine Verbindung.</p></details>
+    <details><summary data-t="q3">Gibt es Leben oder Energie?</summary><p data-t="a3">Nein. Verlierst du ein Level, tippst du auf „Nochmal“ und machst sofort weiter.</p></details>
+    <details><summary data-t="q4">Wie ist es mit Werbung und Käufen?</summary><p data-t="a4">Das Spiel enthält Werbung. Belohnungsvideos sind freiwillig. „Werbung entfernen“ ist eine einmalige Zahlung, mit der die Werbung zwischen den Leveln wegfällt; Belohnungsvideos bleiben freiwillig. Münzen werden nicht verkauft; du verdienst sie beim Spielen und mit Belohnungsvideos.</p></details>
+    <details><summary data-t="q5">Ich kann Farben schwer unterscheiden. Kann ich spielen?</summary><p data-t="a5">Ja. In den Einstellungen gibt es eine Farbhilfe, die den Fliesen kleine Formen hinzufügt.</p></details>
+  </section>
+</main>
+
+<footer>
+  <img src="../assets/icon.png" alt="" width="84" height="84" loading="lazy">
+  <p class="bye" data-t="bye">Ein Teller, ein Rätsel.</p>
+  <p class="legal"><a id="privacy" href="https://mustafaemirkocyigitt.github.io/cini-legal/privacy-en.html" data-t="privacy">Datenschutzerklärung (auf Englisch)</a><a href="mailto:info@cinimo.app">info@cinimo.app</a><span>© 2026 Cinimo</span></p>
+</footer>
+
+<dialog id="viewer" aria-labelledby="pname">
+  <img id="big" alt="" width="720" height="720">
+  <p><strong id="pname"></strong><span id="pchapter"></span></p>
+  <div>
+    <button type="button" id="prev" data-t="prev">Zurück</button>
+    <button type="button" id="close" data-t="close">Schließen</button>
+    <button type="button" id="next" data-t="next">Weiter</button>
+  </div>
+</dialog>
+
+<script src="../assets/plates.js"></script>
+<script src="../main.js?v=d25c8872"></script>
+</body>
+</html>

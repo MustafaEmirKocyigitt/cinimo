@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cinimo.app/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cinimo.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cinimo.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cinimo.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cinimo.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cinimo.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cinimo.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cinimo.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cinimo.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cinimo.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cinimo.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cinimo.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cinimo.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cinimo.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cinimo.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/en/how-to-play/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/nasil-oynanir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/how-to-play/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/iznik-cini-desenleri/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/iznik-cini-desenleri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/iznik-tile-motifs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/iznik-tile-motifs/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/en/iznik-tile-motifs/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/iznik-cini-desenleri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/iznik-tile-motifs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/iznik-tile-motifs/"/>
+  </url>
+  <url>
+    <loc>https://cinimo.app/nasil-oynanir/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cinimo.app/nasil-oynanir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cinimo.app/en/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cinimo.app/en/how-to-play/"/>
+  </url>
+</urlset>
