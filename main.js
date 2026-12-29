@@ -2,24 +2,27 @@
 
 const TEXT = {
   tr: {
+    footHow: "Nasıl oynanır",
+    footMotifs: "İznik çini desenleri",
+    footAbout: "Hakkında",
     home: "Ana sayfa",
     moreRules: "Bütün kurallar ve ipuçları",
     moreMotifs: "İznik çini desenleri ve yorumları",
     locale: "tr_TR",
-    desc: "Çini tabağının halkalarını çevir, çinileri al, rafta üçle. Süresiz, çevrimdışı, düşündüren bir bulmaca.",
+    desc: "Cinimo'da çini tabağının halkalarını çevir, çinileri al, rafta üçle. Süresiz, internetsiz oynanan, düşündüren bir taş eşleştirme bulmacası.",
     share: "Çini tabağının halkalarını çevir, çinileri al, rafta üçle.",
     shareAlt: "Cinimo adı ve oyundan üç ekran: tahta, hazine sandığı, Haftanın dizisi",
     suggest: "Türkçe sürüm",
-    title: "Cinimo: Taş Eşleştirme",
+    title: "Cinimo: Süresiz, İnternetsiz Taş Eşleştirme Bulmacası",
     skip: "İçeriğe geç",
     navHow: "Nasıl oynanır",
     navOwn: "Kendi tabağın",
     navPlates: "Tabaklar",
     navFaq: "Sorular",
     h1: "Halkayı çevir, çiniyi al, üçle.",
-    lead: "El boyaması çini tabaklarda oynanan, düşündüren bir bulmaca. Süre yok; her hamleyi sen seçersin.",
+    lead: "Cinimo, çini tabaklarda oynanan, düşündüren bir taş eşleştirme bulmacası. Süre yok; her hamleyi sen seçersin.",
     cta: "Burada dene",
-    status: "Android ve iPhone için hazırlanıyor.",
+    status: "iPhone ve Android için hazırlanıyor.",
     f1: "İnternetsiz oynanır",
     f2: "Can ve enerji yok",
     f3: "Coin satılmaz",
@@ -83,7 +86,7 @@ const TEXT = {
     d4: "Koyu tema ve renk körlüğüne uygun görünüm. Tek elle, dikey oynanır. Altı dilde.",
     faqTitle: "Merak edilenler",
     q1: "Nereden indirebilirim?",
-    a1: "Oyun henüz mağazalarda değil. Önce Android, ardından iPhone sürümü yayınlanacak.",
+    a1: "Oyun henüz mağazalarda değil. Önce iPhone, ardından Android sürümü yayınlanacak.",
     q2: "İnternet gerekir mi?",
     a2: "Hayır. Bütün seviyeler çevrimdışı oynanır. Reklam izlemek ve satın almak için bağlantı gerekir.",
     q3: "Can ya da enerji sistemi var mı?",
@@ -95,6 +98,8 @@ const TEXT = {
     bye: "Bir tabak, bir bulmaca.",
     privacy: "Gizlilik politikası",
     notFound: "Sayfa bulunamadı",
+    published: "Yayın tarihi",
+    by: "Yazan",
     moves: (n) => `Hamle ${n}`,
     shelf: (n) => `Rafta ${n} çini`,
     ring: ['dış halka', 'iç halka'],
@@ -102,24 +107,27 @@ const TEXT = {
     screens: {"turn": "Üç halkalı oyun tahtası", "match": "Rafta iki aynı çini, üçüncüsü fırçada", "win": "Seviye tamamlandı kartı", "rule": "Kolsuz halka tanıtımı", "broken": "Rafta kırık çini", "make": "Tabak yapma sayfası", "out": "Fırından yeni çıkan tabak", "wall": "Çini duvarında asılı tabaklar", "home": "Ana ekran", "daily": "Günlük tabak", "dark": "Koyu temada ana ekran", "weekly": "Haftanın dizisi ekranı", "chest": "Hazine odasında açılan bölüm sandığı"},
   },
   en: {
+    footHow: "How to play",
+    footMotifs: "Iznik motifs",
+    footAbout: "About",
     home: "Home",
     moreRules: "All the rules and tips",
     moreMotifs: "Iznik tile motifs and how they are read",
     locale: "en_US",
-    desc: "Turn the rings of a hand-painted ceramic plate, take the tiles and match three. A thoughtful offline puzzle with no timer.",
+    desc: "Turn the rings of a ceramic plate, take the tiles and match three. A thoughtful offline puzzle with no timer.",
     share: "Turn the rings of a ceramic plate, take the tiles and match three.",
     shareAlt: "The Cinimo name and three screens from the game: board, treasure chest, weekly set",
     suggest: "English version",
-    title: "Cinimo: Tile Match Puzzle",
+    title: "Cinimo: Offline Tile Match Puzzle with No Timer",
     skip: "Skip to content",
     navHow: "How to play",
     navOwn: "Your own plate",
     navPlates: "Plates",
     navFaq: "Questions",
     h1: "Turn the ring, take the tile, match three.",
-    lead: "A thoughtful puzzle played on hand-painted ceramic plates. No timer; every move is yours to choose.",
+    lead: "Cinimo is a thoughtful tile-matching puzzle played on ceramic plates. No timer; every move is yours to choose.",
     cta: "Try it here",
-    status: "In the making for Android and iPhone.",
+    status: "In the making for iPhone and Android.",
     f1: "Plays offline",
     f2: "No lives, no energy",
     f3: "Coins are never sold",
@@ -183,7 +191,7 @@ const TEXT = {
     d4: "A dark theme and a colour-blind friendly look. Portrait, one-handed play, in six languages.",
     faqTitle: "Questions",
     q1: "Where can I get it?",
-    a1: "The game is not in the stores yet. Android comes first, then iPhone.",
+    a1: "The game is not in the stores yet. iPhone comes first, then Android.",
     q2: "Do I need internet?",
     a2: "No. Every level plays offline. Only ads and purchases need a connection.",
     q3: "Are there lives or energy?",
@@ -195,6 +203,8 @@ const TEXT = {
     bye: "One plate, one puzzle.",
     privacy: "Privacy policy",
     notFound: "Page not found",
+    published: "Published",
+    by: "By",
     moves: (n) => `Moves ${n}`,
     shelf: (n) => `${n} tiles on the shelf`,
     ring: ['outer ring', 'inner ring'],
@@ -202,6 +212,9 @@ const TEXT = {
     screens: {"turn": "Game board with three rings", "match": "Two alike on the shelf, the third at the brush", "win": "Level complete card", "rule": "The no-handle ring being introduced", "broken": "A broken tile on the shelf", "make": "The plate making page", "out": "A plate fresh from the kiln", "wall": "Plates hanging on the wall", "home": "Home screen", "daily": "Daily plate", "dark": "Home screen in the dark theme", "weekly": "The weekly set screen", "chest": "The chapter chest opening in the treasure room"},
   },
   es: {
+    footHow: "Cómo se juega (en inglés)",
+    footMotifs: "Motivos de Iznik (en inglés)",
+    footAbout: "Acerca de (en inglés)",
     home: "Inicio",
     moreRules: "Todas las reglas y consejos (en inglés)",
     moreMotifs: "Los motivos de la cerámica de Iznik (en inglés)",
@@ -210,16 +223,16 @@ const TEXT = {
     share: "Gira los anillos de un plato de cerámica, toma los azulejos y junta tres.",
     shareAlt: "El nombre Cinimo y tres pantallas del juego: tablero, cofre del tesoro, colección semanal",
     suggest: "Versión en español",
-    title: "Cinimo: Puzzle de Azulejos",
+    title: "Cinimo: puzzle de azulejos sin reloj y sin conexión",
     skip: "Saltar al contenido",
     navHow: "Cómo se juega",
     navOwn: "Tu propio plato",
     navPlates: "Platos",
     navFaq: "Preguntas",
     h1: "Gira el anillo, toma el azulejo, junta tres.",
-    lead: "Un puzzle para pensar, sobre platos de cerámica pintados a mano. Sin reloj; cada jugada la eliges tú.",
+    lead: "Cinimo es un puzzle de azulejos para pensar, sobre platos de cerámica. Sin reloj; cada jugada la eliges tú.",
     cta: "Pruébalo aquí",
-    status: "En preparación para Android y iPhone.",
+    status: "En preparación para iPhone y Android.",
     f1: "Funciona sin conexión",
     f2: "Sin vidas ni energía",
     f3: "No se venden monedas",
@@ -283,7 +296,7 @@ const TEXT = {
     d4: "Tema oscuro y una vista pensada para daltónicos. En vertical, con una mano, en seis idiomas.",
     faqTitle: "Preguntas frecuentes",
     q1: "¿Dónde se descarga?",
-    a1: "El juego aún no está en las tiendas. Primero saldrá en Android y después en iPhone.",
+    a1: "El juego aún no está en las tiendas. Primero saldrá en iPhone y después en Android.",
     q2: "¿Necesito internet?",
     a2: "No. Todos los niveles se juegan sin conexión. Solo los anuncios y las compras la necesitan.",
     q3: "¿Hay vidas o energía?",
@@ -301,6 +314,9 @@ const TEXT = {
     screens: {"turn": "Tablero con tres anillos", "match": "Dos iguales en el estante y el tercero en el pincel", "win": "Tarjeta de nivel completado", "rule": "Presentación del anillo sin asa", "broken": "Un azulejo roto en el estante", "make": "La página para crear un plato", "out": "Un plato recién salido del horno", "wall": "Platos colgados en la pared", "home": "Pantalla principal", "daily": "Plato del día", "dark": "Pantalla principal en tema oscuro", "weekly": "Pantalla de la colección semanal", "chest": "El cofre de capítulo en la sala del tesoro"},
   },
   pt: {
+    footHow: "Como jogar (em inglês)",
+    footMotifs: "Motivos de Iznik (em inglês)",
+    footAbout: "Sobre (em inglês)",
     home: "Início",
     moreRules: "Todas as regras e dicas (em inglês)",
     moreMotifs: "Os motivos da cerâmica de Iznik (em inglês)",
@@ -309,16 +325,16 @@ const TEXT = {
     share: "Gire os anéis de um prato de cerâmica, pegue os azulejos e junte três.",
     shareAlt: "O nome Cinimo e três telas do jogo: tabuleiro, baú do tesouro, coleção da semana",
     suggest: "Versão em português",
-    title: "Cinimo: Puzzle de Azulejos",
+    title: "Cinimo: puzzle de azulejos offline e sem relógio",
     skip: "Pular para o conteúdo",
     navHow: "Como jogar",
     navOwn: "Seu próprio prato",
     navPlates: "Pratos",
     navFaq: "Perguntas",
     h1: "Gire o anel, pegue o azulejo, junte três.",
-    lead: "Um puzzle para pensar, em pratos de cerâmica pintados à mão. Sem relógio; cada jogada é você quem escolhe.",
+    lead: "Cinimo é um puzzle de azulejos para pensar, em pratos de cerâmica. Sem relógio; cada jogada é você quem escolhe.",
     cta: "Experimente aqui",
-    status: "Em preparação para Android e iPhone.",
+    status: "Em preparação para iPhone e Android.",
     f1: "Funciona offline",
     f2: "Sem vidas nem energia",
     f3: "Moedas não são vendidas",
@@ -382,7 +398,7 @@ const TEXT = {
     d4: "Tema escuro e um visual pensado para daltônicos. Na vertical, com uma mão, em seis idiomas.",
     faqTitle: "Perguntas frequentes",
     q1: "Onde baixar?",
-    a1: "O jogo ainda não está nas lojas. Primeiro sai para Android, depois para iPhone.",
+    a1: "O jogo ainda não está nas lojas. Primeiro sai para iPhone, depois para Android.",
     q2: "Precisa de internet?",
     a2: "Não. Todos os níveis funcionam offline. Só anúncios e compras precisam de conexão.",
     q3: "Existem vidas ou energia?",
@@ -400,6 +416,9 @@ const TEXT = {
     screens: {"turn": "Tabuleiro com três anéis", "match": "Dois iguais na prateleira e o terceiro no pincel", "win": "Cartão de nível concluído", "rule": "Apresentação do anel sem alça", "broken": "Um azulejo quebrado na prateleira", "make": "A página de criar um prato", "out": "Um prato recém-saído do forno", "wall": "Pratos pendurados no mural", "home": "Tela inicial", "daily": "Prato do dia", "dark": "Tela inicial no tema escuro", "weekly": "Tela da coleção da semana", "chest": "O baú do capítulo na sala do tesouro"},
   },
   de: {
+    footHow: "So wird gespielt (auf Englisch)",
+    footMotifs: "Iznik-Motive (auf Englisch)",
+    footAbout: "Über Cinimo (auf Englisch)",
     home: "Startseite",
     moreRules: "Alle Regeln und Tipps (auf Englisch)",
     moreMotifs: "Motive der Iznik-Fliesen (auf Englisch)",
@@ -408,16 +427,16 @@ const TEXT = {
     share: "Dreh die Ringe eines Keramiktellers, nimm die Fliesen und sammle drei gleiche.",
     shareAlt: "Der Name Cinimo und drei Bildschirme aus dem Spiel: Brett, Schatztruhe, Wochen-Reihe",
     suggest: "Deutsche Version",
-    title: "Cinimo: Fliesen-Match Puzzle",
+    title: "Cinimo: Fliesen-Puzzle, offline und ohne Zeitlimit",
     skip: "Zum Inhalt springen",
     navHow: "So wird gespielt",
     navOwn: "Eigener Teller",
     navPlates: "Teller",
     navFaq: "Fragen",
     h1: "Ring drehen, Fliese nehmen, drei sammeln.",
-    lead: "Ein Puzzle zum Nachdenken auf handbemalten Keramiktellern. Keine Uhr; jeden Zug wählst du selbst.",
+    lead: "Cinimo ist ein Fliesen-Puzzle zum Nachdenken auf Keramiktellern. Keine Uhr; jeden Zug wählst du selbst.",
     cta: "Hier ausprobieren",
-    status: "Für Android und iPhone in Arbeit.",
+    status: "Für iPhone und Android in Arbeit.",
     f1: "Offline spielbar",
     f2: "Keine Leben, keine Energie",
     f3: "Keine Münzen zu kaufen",
@@ -481,7 +500,7 @@ const TEXT = {
     d4: "Dunkles Design und eine Ansicht für Farbsehschwäche. Hochformat, mit einer Hand, in sechs Sprachen.",
     faqTitle: "Häufige Fragen",
     q1: "Wo bekomme ich das Spiel?",
-    a1: "Das Spiel ist noch nicht in den Stores. Zuerst kommt Android, dann iPhone.",
+    a1: "Das Spiel ist noch nicht in den Stores. Zuerst kommt iPhone, dann Android.",
     q2: "Brauche ich Internet?",
     a2: "Nein. Alle Level laufen offline. Nur Werbung und Käufe brauchen eine Verbindung.",
     q3: "Gibt es Leben oder Energie?",
@@ -499,6 +518,9 @@ const TEXT = {
     screens: {"turn": "Spielbrett mit drei Ringen", "match": "Zwei gleiche im Regal, die dritte am Pinsel", "win": "Karte „Level geschafft“", "rule": "Vorstellung des Rings ohne Griff", "broken": "Eine zerbrochene Fliese im Regal", "make": "Die Seite zum Gestalten eines Tellers", "out": "Ein Teller frisch aus dem Ofen", "wall": "Teller an der Wand", "home": "Startbildschirm", "daily": "Tagesteller", "dark": "Startbildschirm im dunklen Design", "weekly": "Bildschirm der Wochen-Reihe", "chest": "Die Kapiteltruhe in der Schatzkammer"},
   },
   fr: {
+    footHow: "Comment jouer (en anglais)",
+    footMotifs: "Motifs d’Iznik (en anglais)",
+    footAbout: "À propos (en anglais)",
     home: "Accueil",
     moreRules: "Toutes les règles et astuces (en anglais)",
     moreMotifs: "Les motifs des carreaux d’Iznik (en anglais)",
@@ -507,16 +529,16 @@ const TEXT = {
     share: "Tourne les anneaux d’une assiette en céramique, prends les carreaux et réunis-en trois.",
     shareAlt: "Le nom Cinimo et trois écrans du jeu : plateau, coffre au trésor, collection de la semaine",
     suggest: "Version française",
-    title: "Cinimo : puzzle de carreaux",
+    title: "Cinimo : puzzle de carreaux hors ligne, sans chrono",
     skip: "Aller au contenu",
     navHow: "Comment jouer",
     navOwn: "Ton assiette",
     navPlates: "Assiettes",
     navFaq: "Questions",
     h1: "Tourne l’anneau, prends le carreau, réunis-en trois.",
-    lead: "Un puzzle qui fait réfléchir, sur des assiettes en céramique peintes à la main. Pas de chrono ; chaque coup, c’est toi qui le choisis.",
+    lead: "Cinimo est un puzzle de carreaux qui fait réfléchir, sur des assiettes en céramique. Pas de chrono ; chaque coup, c’est toi qui le choisis.",
     cta: "Essaie ici",
-    status: "En préparation pour Android et iPhone.",
+    status: "En préparation pour iPhone et Android.",
     f1: "Jouable hors ligne",
     f2: "Ni vies ni énergie",
     f3: "Aucune pièce à acheter",
@@ -580,7 +602,7 @@ const TEXT = {
     d4: "Thème sombre et affichage adapté aux daltoniens. En mode portrait, d’une main, en six langues.",
     faqTitle: "Questions fréquentes",
     q1: "Où le télécharger ?",
-    a1: "Le jeu n’est pas encore dans les boutiques. D’abord sur Android, puis sur iPhone.",
+    a1: "Le jeu n’est pas encore dans les boutiques. D’abord sur iPhone, puis sur Android.",
     q2: "Faut-il internet ?",
     a2: "Non. Tous les niveaux se jouent hors ligne. Seuls la publicité et les achats demandent une connexion.",
     q3: "Y a-t-il des vies ou de l’énergie ?",
@@ -638,7 +660,7 @@ function newPlate() {
       button.type = 'button';
       button.className = 'tile';
       const tile = { motif: bag[tiles.length], ring, r, k, arm, button };
-      button.innerHTML = `<img src="${src(tile.motif)}" alt="" draggable="false">`;
+      button.innerHTML = `<img src="${src(tile.motif)}" alt="" width="192" height="192" draggable="false">`;
       button.addEventListener('click', () => { if (!dragged) bring(tile); });
       button.addEventListener('keydown', (e) => {
         const dir = { ArrowLeft: 1, ArrowRight: -1 }[e.key];
@@ -690,7 +712,7 @@ function drawShelf(popping = null) {
     const slot = document.createElement('div');
     const motif = shelf[i];
     slot.className = 'slot' + (motif ? ' full' : '') + (motif && motif === popping ? ' pop' : '');
-    if (motif) slot.innerHTML = `<img src="${src(motif)}" alt="${TEXT[lang].motifs[motif]}">`;
+    if (motif) slot.innerHTML = `<img src="${src(motif)}" alt="${TEXT[lang].motifs[motif]}" width="192" height="192">`;
     return slot;
   }));
   $('shelf').setAttribute('aria-label', TEXT[lang].shelf(shelf.length));
@@ -719,6 +741,7 @@ async function fly(tile, slotIndex) {
   flyer.className = 'flyer';
   flyer.src = src(tile.motif);
   flyer.alt = '';
+  flyer.width = flyer.height = 192;
   Object.assign(flyer.style, { left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, height: `${from.height}px` });
   document.body.append(flyer);
   const dx = to.left - from.left, dy = to.top - from.top;
@@ -805,23 +828,20 @@ addEventListener('scroll', solid, { passive: true });
 solid();
 
 /* ---------- plate wall and viewer ---------- */
-const COUNT = window.PLATES.tr.length;
-const pad = (i) => String(i + 1).padStart(2, '0');
+/* The plates are in the page (build.mjs): name, file addresses and all. */
+const PLATE_BUTTONS = [...$('plates').querySelectorAll('button')];
+const COUNT = PLATE_BUTTONS.length;
 let shown = 0;
 
-$('plates').replaceChildren(...Array.from({ length: COUNT }, (_, i) => {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.setAttribute('aria-label', window.PLATES[lang][i]);
-  button.innerHTML = `<img src="${BASE}assets/plate_${pad(i)}.webp" alt="" width="320" height="320" loading="lazy">`;
-  button.addEventListener('click', () => { show(i); $('viewer').showModal(); });
-  return button;
-}));
+PLATE_BUTTONS.forEach((button, i) => button.addEventListener('click', () => { show(i); $('viewer').showModal(); }));
 
 function show(i) {
   shown = (i + COUNT) % COUNT;
-  const name = window.PLATES[lang][shown];
-  $('big').src = `${BASE}assets/big_${pad(shown)}.webp`;
+  const button = PLATE_BUTTONS[shown], name = button.querySelector('img').alt;
+  const { medium, large } = button.dataset;
+  $('big').srcset = `${medium} 540w, ${large} 720w`;
+  $('big').sizes = 'min(92vw - 48px, 472px)';
+  $('big').src = large;
   $('big').alt = name;
   $('pname').textContent = name;
   $('pchapter').textContent = TEXT[lang].chapter.replace('{n}', shown + 1);
