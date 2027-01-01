@@ -34,6 +34,10 @@ const TEXT = {
     again: "Yeni tabak",
     win: "Tabak tamam",
     lose: "Raf doldu",
+    videoTitle: "Rafta tek yer kaldı. Hangisini alırsın?",
+    videoText: "1, 2 ya da 3? Cevabını düşün, sonra videoyu izle. 17 saniye sürüyor.",
+    videoPlay: "Videoyu oynat",
+    videoNote: "Oynatınca video YouTube’dan yüklenir.",
     howTitle: "Kolay öğrenilir, düşündürür",
     s1t: "Halkayı çevir",
     s1: "İçteki çiniye ulaşmak için dış halkada bir boşluğu fırçanın önüne getir.",
@@ -142,6 +146,10 @@ const TEXT = {
     again: "New plate",
     win: "Plate cleared",
     lose: "Shelf full",
+    videoTitle: "One slot left. Which tile would you take?",
+    videoText: "1, 2 or 3? Make your pick, then watch the video. It takes 17 seconds.",
+    videoPlay: "Play the video",
+    videoNote: "The video loads from YouTube when you press play.",
     howTitle: "Easy to learn, made to think",
     s1t: "Turn the ring",
     s1: "To reach an inner tile, bring a gap in the outer ring to the brush.",
@@ -250,6 +258,10 @@ const TEXT = {
     again: "Otro plato",
     win: "Plato completo",
     lose: "Estante lleno",
+    videoTitle: "Queda un solo hueco. ¿Qué azulejo elegirías?",
+    videoText: "¿1, 2 o 3? Decide y luego mira el video. Dura 17 segundos.",
+    videoPlay: "Reproducir el video",
+    videoNote: "El video se carga desde YouTube al reproducirlo.",
     howTitle: "Fácil de aprender, da que pensar",
     s1t: "Gira el anillo",
     s1: "Para llegar a un azulejo interior, lleva un hueco del anillo exterior hasta el pincel.",
@@ -355,6 +367,10 @@ const TEXT = {
     again: "Novo prato",
     win: "Prato limpo",
     lose: "Prateleira cheia",
+    videoTitle: "Só resta um espaço. Qual azulejo você pegaria?",
+    videoText: "1, 2 ou 3? Escolha e depois veja o vídeo. Dura 17 segundos.",
+    videoPlay: "Reproduzir o vídeo",
+    videoNote: "O vídeo é carregado do YouTube quando você dá play.",
     howTitle: "Fácil de aprender, faz pensar",
     s1t: "Gire o anel",
     s1: "Para alcançar um azulejo de dentro, leve uma vaga do anel de fora até o pincel.",
@@ -460,6 +476,10 @@ const TEXT = {
     again: "Neuer Teller",
     win: "Teller geschafft",
     lose: "Regal voll",
+    videoTitle: "Nur noch ein Platz frei. Welche Fliese nimmst du?",
+    videoText: "1, 2 oder 3? Entscheide dich und sieh dir dann das Video an. Es dauert 17 Sekunden.",
+    videoPlay: "Video abspielen",
+    videoNote: "Das Video wird erst beim Abspielen von YouTube geladen.",
     howTitle: "Leicht zu lernen, gut zum Grübeln",
     s1t: "Ring drehen",
     s1: "Um eine innere Fliese zu erreichen, bring eine Lücke im äußeren Ring zum Pinsel.",
@@ -565,6 +585,10 @@ const TEXT = {
     again: "Nouvelle assiette",
     win: "Assiette terminée",
     lose: "Étagère pleine",
+    videoTitle: "Plus qu’une place. Quel carreau prendrais-tu ?",
+    videoText: "1, 2 ou 3 ? Fais ton choix, puis regarde la vidéo. Elle dure 17 secondes.",
+    videoPlay: "Lire la vidéo",
+    videoNote: "La vidéo se charge depuis YouTube quand tu lances la lecture.",
     howTitle: "Simple à apprendre, fait réfléchir",
     s1t: "Tourne l’anneau",
     s1: "Pour atteindre un carreau intérieur, amène un vide de l’anneau extérieur au pinceau.",
@@ -840,6 +864,20 @@ addEventListener('pointermove', (e) => {
 ['pointerup', 'pointercancel'].forEach((n) => addEventListener(n, () => { drag = null; }));
 
 /* ---------- navigation ---------- */
+/* The video is a plain link to YouTube; nothing loads from there before a click. */
+$('video').addEventListener('click', (e) => {
+  if (e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  const link = e.currentTarget;
+  const frame = document.createElement('iframe');
+  frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1&playsinline=1&rel=0`;
+  frame.title = TEXT[lang].videoTitle;
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  link.replaceWith(frame);
+  frame.focus();
+});
+
 const nav = $('top');
 const solid = () => nav.classList.toggle('solid', scrollY > 30);
 addEventListener('scroll', solid, { passive: true });
